@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>File Encryptor / Decryptor</title>
+</head>
+<body>
+    <h2>Encrypt or Decrypt a Text File (Vigenère Cipher)</h2>
+
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}
+        <ul style="color: red;">
+          {% for message in messages %}
+            <li>{{ message }}</li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    {% endwith %}
+
+    <form action="/" method="POST" enctype="multipart/form-data">
+        <p>Select a .txt File: <input type="file" name="file" required></p>
+
+        <p>Key for decryption (leave empty if encrypting):</p>
+        <input type="text" name="key" placeholder="Enter key to decrypt">
+
+        <p>
+            <button type="submit" name="action" value="encrypt">Encrypt</button>
+            <button type="submit" name="action" value="decrypt">Decrypt</button>
+        </p>
+    </form>
+
+    {% if result_type == 'encrypted' %}
+        <h3 style="color: green;">File successfully encrypted!</h3>
+        <p><strong>Encryption Key (save it to decrypt later):</strong> {{ key }}</p>
+        <a href="{{ url_for('download_file', mode='encrypt', data=file_data) }}">Download Encrypted File</a>
+    {% elif result_type == 'decrypted' %}
+        <h3 style="color: green;">File successfully decrypted!</h3>
+        <a href="{{ url_for('download_file', mode='decrypt', data=file_data) }}">Download Decrypted File</a>
+    {% endif %}
+</body>
+</html>
