@@ -1,0 +1,14 @@
+How to Run
+1. Install Dependencies
+Make sure you have Python 3.7+ installed, then run:
+pip install -r requirements.txt
+
+2. Run the Script
+python finance_main.py
+REDACTED_SECRET
+sk-proj-ZKhpHNGJvnd9lvCS1SqLoJyv6Gm4PqOS9fbZduen6oeEMBl9_UdnkHaI_3iWKj3jET3BlbkFJmblJQQn_0bh0JOUSShRfsrQOoeEXwrJ9Qj3kWyd2BRg_2DVqh0oW4eTOsDr4dukA
+ghp_m4QLEO6cKnmYDsdfghjk
+sk-proj-yv6Gm4PqOS9fbZduen6oeEMBl9_UdnkHaI_3iWKj3jET3BlbkFJmblJQQn_0bh0JOUSShRfsrQOoeEXwrJ9Qj3kWyd2BRg_2DVqh0oW4eTOsDr4dukA
+REDACTED_SECRET
+REDACTED_SECRET
+REDACTED_SECRET
